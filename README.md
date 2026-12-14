@@ -20,18 +20,16 @@ I'm a backend and systems software engineer. I mostly write **C++** and **Python
 ## How I do it
 | | |
 |:--|:--|
-| **Languages** | [![Languages](https://skillicons.dev/icons?i=cpp,c,python)](https://skillicons.dev) |
-| **Frameworks & Libraries** | [![Frameworks](https://skillicons.dev/icons?i=qt,opencv,fastapi,flask,tailwind)](https://skillicons.dev) |
-| **Databases** | [![Databases](https://skillicons.dev/icons?i=mysql,sqlite)](https://skillicons.dev) |
-| **Build, CI & Observability** | [![DevOps](https://skillicons.dev/icons?i=git,cmake,docker,jenkins,grafana,prometheus)](https://skillicons.dev) |
-| **Platforms** | [![Platforms](https://skillicons.dev/icons?i=linux,ubuntu,redhat,windows)](https://skillicons.dev) |
-| **Editors** | [![Editors](https://skillicons.dev/icons?i=vim,vscode,vscodium)](https://skillicons.dev) |
+| **Languages** | [![C++, C, Python](https://skillicons.dev/icons?i=cpp,c,python)](https://skillicons.dev) |
+| **Frameworks & Libraries** | [![Qt, OpenCV, FastAPI, Flask](https://skillicons.dev/icons?i=qt,opencv,fastapi,flask)](https://skillicons.dev) |
+| **Databases** | [![MySQL, SQLite](https://skillicons.dev/icons?i=mysql,sqlite)](https://skillicons.dev) |
+| **Build, CI & Observability** | [![Git, CMake, Docker, Jenkins, Grafana, Prometheus](https://skillicons.dev/icons?i=git,cmake,docker,jenkins,grafana,prometheus)](https://skillicons.dev) |
+| **Platforms** | [![Linux, Ubuntu, Red Hat, Windows](https://skillicons.dev/icons?i=linux,ubuntu,redhat,windows)](https://skillicons.dev) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3f3a36,100:e8bf96&height=3" width="100%" alt="" /><!-- hr -->
 
-<!-- Footer? -->
 <p align="center">
     <sub>Like what you see? Demos and write-ups live at <a href="https://dariusbrown.dev/">dariusbrown.dev</a>.</sub>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8bf96,100:3f3a36&height=110&section=footer" width="100%" alt="" /><!-- hr -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8bf96,100:3f3a36&height=110&section=footer" width="100%" alt="" /><!-- wave footer -->
