@@ -15,7 +15,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3f3a36,100:e8bf96&height=3" width="100%" alt="" /><!-- hr -->
 
 ## What I do
-I'm a backend and systems software engineer. I mostly write **C++** and **Python** on **Linux**, working on APIs, desktop apps, computer vision, and the build and monitoring setup behind them.
+I mostly write **C++** and **Python** on **Linux**, working on APIs, desktop apps, computer vision, and the build and monitoring setup behind them.
 
 ## How I do it
 | | |
