@@ -2,7 +2,7 @@
 
 <!-- Self typing GIF -->
 <p align="center">
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sometype+Mono&letterSpacing=0.05rem&duration=2500&pause=1500&color=E8BF96&center=true&vCenter=true&width=480&lines=Backend+%26+Systems+Software+Engineer;C%2B%2B+%C2%B7+Python+%C2%B7+Linux;I+don't+use+Arch+btw" alt="Backend & Systems Software Engineer" /></a>
+    <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Sometype+Mono&letterSpacing=0.05rem&duration=2500&pause=1500&color=E8BF96&center=true&vCenter=true&width=480&lines=Backend+%26+Systems+Software+Engineer;C%2B%2B+%C2%B7+Python+%C2%B7+Linux;I+don't+use+Arch+btw" alt="Backend & Systems Software Engineer" /></a>
 </p>
 
 <!-- Portfolio Badges -->
