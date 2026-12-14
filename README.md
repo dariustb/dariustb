@@ -15,7 +15,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3f3a36,100:e8bf96&height=3" width="100%" alt="" /><!-- hr -->
 
 ## What I do
-I build the parts of software you don't see but always feel: backend services, systems tooling, and the pipelines that keep them shipping. My work lives mostly in **C++** and **Python** on **Linux**, from desktop apps and computer vision to APIs, CI/CD, and observability.
+I'm a backend and systems software engineer. I mostly write **C++** and **Python** on **Linux**, working on APIs, desktop apps, computer vision, and the build and monitoring setup behind them.
 
 ## How I do it
 | | |
