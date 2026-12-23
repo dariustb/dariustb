@@ -7,9 +7,9 @@
 
 <!-- Portfolio Badges -->
 <p align="center">
-    <a href="https://dariusbrown.dev/"><img src="https://forthebadge.com/api/badges/generate?panels=2&primaryLabel=Docs+%26%2338%3B+Demos&secondaryLabel=View+Portfolio&primaryBGColor=%233f3a36&primaryTextColor=%23FFFFFF&secondaryBGColor=%23e8bf96&secondaryTextColor=%23272422&primaryFontSize=12&primaryFontWeight=400&primaryLetterSpacing=2.5&primaryFontFamily=Roboto&primaryTextTransform=uppercase&secondaryFontSize=12&secondaryFontWeight=400&secondaryLetterSpacing=2.5&secondaryFontFamily=Roboto&secondaryTextTransform=uppercase&scale=0.9" alt="View Portfolio" /></a>
+    <a href="https://dariusbrown.dev/"><img src="./assets/badge-portfolio.svg" alt="View Portfolio" /></a>
     &nbsp;
-    <a href="https://dariusbrown.dev/resume.pdf"><img src="https://forthebadge.com/api/badges/generate?panels=2&primaryLabel=Background&secondaryLabel=View+Resume&primaryBGColor=%233f3a36&primaryTextColor=%23FFFFFF&secondaryBGColor=%23e8bf96&secondaryTextColor=%23272422&primaryFontSize=12&primaryFontWeight=400&primaryLetterSpacing=2.5&primaryFontFamily=Roboto&primaryTextTransform=uppercase&secondaryFontSize=12&secondaryFontWeight=400&secondaryLetterSpacing=2.5&secondaryFontFamily=Roboto&secondaryTextTransform=uppercase&scale=0.9" alt="View Resume" /></a>
+    <a href="https://dariusbrown.dev/resume.pdf"><img src="./assets/badge-resume.svg" alt="View Resume" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3f3a36,100:e8bf96&height=3" width="100%" alt="" /><!-- hr -->

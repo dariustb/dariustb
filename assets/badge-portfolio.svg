@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="303" height="36" viewBox="0 0 303 36" role="img" aria-label="View Portfolio">
+  <title>View Portfolio</title>
+  <rect width="146" height="36" fill="#3f3a36"/>
+  <rect x="146" width="157" height="36" fill="#e8bf96"/>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" font-weight="400" text-anchor="middle">
+    <text x="73" y="22" textLength="106" fill="#ffffff">DOCS &amp; DEMOS</text>
+    <text x="224.5" y="22" textLength="117" fill="#272422">VIEW PORTFOLIO</text>
+  </g>
+</svg>
